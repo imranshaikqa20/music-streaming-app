@@ -1,0 +1,182 @@
+/* =========================
+   TOP BAR
+========================= */
+.top-bar {
+  height: 60px;
+  background: linear-gradient(90deg, #000, #111);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1db954;
+  cursor: pointer;
+}
+
+.top-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.top-actions button {
+  background: #1e1e1e;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.logout-btn {
+  background: #1db954 !important;
+  color: black !important;
+  font-weight: bold;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+.search-layout {
+  display: flex;
+  height: calc(100vh - 120px); /* top bar + bottom player */
+  background: #0b0b0b;
+  color: white;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.playlist-sidebar {
+  width: 240px;
+  background: #000;
+  padding: 25px;
+  border-right: 1px solid #1a1a1a;
+}
+
+.playlist-item {
+  color: #aaa;
+  margin-top: 10px;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.search-main {
+  flex: 1;
+  padding: 30px;
+  background: radial-gradient(circle at top, #1a1a1a, #0b0b0b);
+}
+
+/* =========================
+   SEARCH BAR
+========================= */
+.search-bar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 14px 22px;
+  border-radius: 30px;
+  border: none;
+  background: #1e1e1e;
+  color: white;
+  outline: none;
+}
+
+.search-bar button {
+  background: #1db954;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* =========================
+   SONG LIST
+========================= */
+.song-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.song-row {
+  background: linear-gradient(180deg, #1b1b1b, #121212);
+  padding: 20px;
+  border-radius: 18px;
+}
+
+.song-top {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.play-icon {
+  color: #1db954;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.song-title {
+  font-weight: 600;
+}
+
+.song-artist {
+  font-size: 13px;
+  color: #aaa;
+}
+
+.song-row select {
+  margin-left: auto;
+  background: #1e1e1e;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+/* =========================
+   INLINE WAVEFORM
+========================= */
+.inline-wave {
+  margin-top: 15px;
+}
+
+/* =========================
+   BOTTOM PLAYER
+========================= */
+.bottom-player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #121212;
+  border-top: 1px solid #1a1a1a;
+  padding: 12px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* ✅ FIXED LINE */
+}
+
+.bottom-player .artist {
+  font-size: 13px;
+  color: #aaa;
+}
+
+.bottom-player button {
+  background: #1db954;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 50%;
+  cursor: pointer;
+}

@@ -1,0 +1,27 @@
+.btn {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-play {
+  background-color: #1db954;
+  color: #000;
+}
+
+.btn-play:hover {
+  background-color: #1ed760;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #1db954;
+  color: #1db954;
+}
+
+.btn-outline:hover {
+  background-color: #1db954;
+  color: black;
+}

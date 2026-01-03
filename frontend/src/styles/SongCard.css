@@ -1,0 +1,24 @@
+.song-card {
+  background-color: #181818;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+.song-card:hover {
+  background-color: #202020;
+}
+
+.song-title {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.song-artist {
+  color: #b3b3b3;
+  font-size: 13px;
+}

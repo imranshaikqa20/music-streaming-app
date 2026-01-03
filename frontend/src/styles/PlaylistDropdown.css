@@ -1,0 +1,12 @@
+.playlist-dropdown {
+  background-color: #181818;
+  color: white;
+  border: 1px solid #333;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.playlist-dropdown option {
+  background-color: #181818;
+  color: white;
+}

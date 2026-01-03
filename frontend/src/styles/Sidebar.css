@@ -1,0 +1,24 @@
+.sidebar {
+  width: 230px;
+  background: #121212;
+  padding: 20px;
+  height: calc(100vh - 60px);
+  border-right: 1px solid #1f1f1f;
+}
+
+.sidebar h3 {
+  color: #1db954;
+  margin-bottom: 15px;
+}
+
+.playlist-item {
+  padding: 8px;
+  color: #b3b3b3;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.playlist-item:hover {
+  background: #1f1f1f;
+  color: white;
+}

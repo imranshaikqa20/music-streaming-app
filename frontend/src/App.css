@@ -1,0 +1,9 @@
+.app-container {
+  min-height: 100vh;
+  background-color: #0f0f0f;
+}
+
+/* Common container */
+.page-container {
+  padding: 20px;
+}
